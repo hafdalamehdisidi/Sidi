@@ -1,0 +1,46 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    &__brand {
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 1.2rem;
+    }
+
+    &__spacer {
+        flex: 1 1 auto;
+    }
+
+    &__links {
+        display: none;
+        gap: 0.25rem;
+
+        @media (min-width: 768px) {
+            display: flex;
+        }
+    }
+
+    &__link--active {
+        font-weight: 700;
+        text-decoration: underline;
+    }
+
+    &__toggle {
+        @media (min-width: 768px) {
+            display: none;
+        }
+    }
+}
+
+.navbar__mobile-menu {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    background: var(--mat-sys-surface, #fff);
+
+    @media (min-width: 768px) {
+        display: none;
+    }
+}
